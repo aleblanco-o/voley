@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.secret
+
+# Local-only master research & Spanish backups (never pushed to public repo)
+research.md
+App de vóley *.md
+plan_fase1.md
